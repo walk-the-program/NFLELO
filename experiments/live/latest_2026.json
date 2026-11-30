@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-11-30T01:04:36Z",
+ "run_at_utc": "2026-11-30T03:02:45Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "b6d2f7b8828f2a00",
+ "data_hash": "fe7089bec626bb76",
  "next_feature_week": 13,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
@@ -26,7 +26,7 @@
    "away_qb_id": "00-0041562",
    "away_qb_name": "Fernando Mendoza",
    "away_qb_source": "nflverse",
-   "logged": true
+   "logged": false
   },
   {
    "game_id": "2026_12_CAR_TB",
