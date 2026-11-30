@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 12,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.2,
+  "hfa_current": 34.0,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -29,10 +29,10 @@
     },
     {
       "franchise": "SF",
-      "rating": 1667.8,
+      "rating": 1677.9,
       "rank": 2,
-      "last_game_date": "2026-11-22",
-      "rating_change": 0.0,
+      "last_game_date": "2026-11-29",
+      "rating_change": 10.1,
       "rank_change": 0
     },
     {
@@ -60,28 +60,28 @@
       "rank_change": 4
     },
     {
-      "franchise": "SEA",
-      "rating": 1615.4,
-      "rank": 6,
-      "last_game_date": "2026-11-15",
-      "rating_change": 0.0,
-      "rank_change": 1
-    },
-    {
       "franchise": "DET",
       "rating": 1610.3,
-      "rank": 7,
+      "rank": 6,
       "last_game_date": "2026-11-26",
       "rating_change": -18.0,
-      "rank_change": -3
+      "rank_change": -2
     },
     {
       "franchise": "DEN",
       "rating": 1605.5,
-      "rank": 8,
+      "rank": 7,
       "last_game_date": "2026-11-27",
       "rating_change": -39.5,
-      "rank_change": -5
+      "rank_change": -4
+    },
+    {
+      "franchise": "SEA",
+      "rating": 1605.3,
+      "rank": 8,
+      "last_game_date": "2026-11-29",
+      "rating_change": -10.1,
+      "rank_change": -1
     },
     {
       "franchise": "CIN",
@@ -116,28 +116,28 @@
       "rank_change": 1
     },
     {
-      "franchise": "HOU",
-      "rating": 1540.1,
+      "franchise": "NE",
+      "rating": 1540.5,
       "rank": 13,
       "last_game_date": "2026-11-29",
+      "rating_change": 21.7,
+      "rank_change": 2
+    },
+    {
+      "franchise": "HOU",
+      "rating": 1540.1,
+      "rank": 14,
+      "last_game_date": "2026-11-29",
       "rating_change": 8.6,
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "franchise": "GB",
       "rating": 1526.5,
-      "rank": 14,
+      "rank": 15,
       "last_game_date": "2026-11-25",
       "rating_change": -18.6,
-      "rank_change": -2
-    },
-    {
-      "franchise": "NE",
-      "rating": 1518.7,
-      "rank": 15,
-      "last_game_date": "2026-11-15",
-      "rating_change": 0.0,
-      "rank_change": 0
+      "rank_change": -3
     },
     {
       "franchise": "NYG",
@@ -156,28 +156,28 @@
       "rank_change": 0
     },
     {
+      "franchise": "WAS",
+      "rating": 1475.7,
+      "rank": 18,
+      "last_game_date": "2026-11-29",
+      "rating_change": 35.2,
+      "rank_change": 3
+    },
+    {
       "franchise": "CLE",
       "rating": 1463.1,
-      "rank": 18,
+      "rank": 19,
       "last_game_date": "2026-11-15",
       "rating_change": 0.0,
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "franchise": "DAL",
       "rating": 1457.8,
-      "rank": 19,
+      "rank": 20,
       "last_game_date": "2026-11-26",
       "rating_change": -9.1,
-      "rank_change": -1
-    },
-    {
-      "franchise": "WAS",
-      "rating": 1456.7,
-      "rank": 20,
-      "last_game_date": "2026-11-23",
-      "rating_change": 16.1,
-      "rank_change": 1
+      "rank_change": -2
     },
     {
       "franchise": "CAR",
@@ -236,27 +236,27 @@
       "rank_change": 3
     },
     {
-      "franchise": "LAC",
-      "rating": 1376.4,
-      "rank": 28,
-      "last_game_date": "2026-11-22",
-      "rating_change": 0.0,
-      "rank_change": 0
-    },
-    {
       "franchise": "IND",
-      "rating": 1367.1,
-      "rank": 29,
+      "rating": 1367.2,
+      "rank": 28,
       "last_game_date": "2026-11-29",
       "rating_change": -12.0,
-      "rank_change": -2
+      "rank_change": -1
+    },
+    {
+      "franchise": "LAC",
+      "rating": 1354.7,
+      "rank": 29,
+      "last_game_date": "2026-11-29",
+      "rating_change": -21.7,
+      "rank_change": -1
     },
     {
       "franchise": "ARI",
-      "rating": 1358.9,
+      "rating": 1339.9,
       "rank": 30,
-      "last_game_date": "2026-11-22",
-      "rating_change": 0.0,
+      "last_game_date": "2026-11-29",
+      "rating_change": -19.1,
       "rank_change": -1
     },
     {
