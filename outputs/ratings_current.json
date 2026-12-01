@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "season": 2026,
   "week": 12,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 33.7,
+  "hfa_current": 33.4,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -57,7 +57,7 @@
       "rank": 5,
       "last_game_date": "2026-11-25",
       "rating_change": 18.6,
-      "rank_change": 4
+      "rank_change": 3
     },
     {
       "franchise": "DET",
@@ -88,8 +88,8 @@
       "rating": 1605.3,
       "rank": 9,
       "last_game_date": "2026-11-29",
-      "rating_change": -7.0,
-      "rank_change": -1
+      "rating_change": 9.1,
+      "rank_change": 0
     },
     {
       "franchise": "MIN",
@@ -148,20 +148,20 @@
       "rank_change": 0
     },
     {
-      "franchise": "TB",
-      "rating": 1479.5,
+      "franchise": "CAR",
+      "rating": 1490.5,
       "rank": 17,
-      "last_game_date": "2026-11-22",
-      "rating_change": 0.0,
-      "rank_change": 0
+      "last_game_date": "2026-11-30",
+      "rating_change": 35.2,
+      "rank_change": 4
     },
     {
       "franchise": "WAS",
       "rating": 1475.7,
       "rank": 18,
       "last_game_date": "2026-11-29",
-      "rating_change": 35.2,
-      "rank_change": 3
+      "rating_change": 19.1,
+      "rank_change": 2
     },
     {
       "franchise": "DAL",
@@ -172,12 +172,12 @@
       "rank_change": -1
     },
     {
-      "franchise": "CAR",
-      "rating": 1455.3,
+      "franchise": "TB",
+      "rating": 1444.3,
       "rank": 20,
-      "last_game_date": "2026-11-22",
-      "rating_change": 0.0,
-      "rank_change": 0
+      "last_game_date": "2026-11-30",
+      "rating_change": -35.2,
+      "rank_change": -3
     },
     {
       "franchise": "CLE",
