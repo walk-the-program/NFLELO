@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 13,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.5,
+  "hfa_current": 34.7,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -101,10 +101,10 @@
     },
     {
       "franchise": "PIT",
-      "rating": 1574.0,
+      "rating": 1584.8,
       "rank": 11,
-      "last_game_date": "2026-11-27",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-06",
+      "rating_change": 10.9,
       "rank_change": 1
     },
     {
@@ -133,10 +133,10 @@
     },
     {
       "franchise": "HOU",
-      "rating": 1540.1,
+      "rating": 1529.2,
       "rank": 15,
-      "last_game_date": "2026-11-29",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-06",
+      "rating_change": -10.9,
       "rank_change": -1
     },
     {
@@ -261,7 +261,7 @@
     },
     {
       "franchise": "TEN",
-      "rating": 1320.6,
+      "rating": 1320.5,
       "rank": 31,
       "last_game_date": "2026-12-06",
       "rating_change": 31.6,
