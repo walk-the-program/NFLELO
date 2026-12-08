@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-12-07T16:46:23Z",
+ "run_at_utc": "2026-12-08T03:03:24Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "e0216424c3118025",
+ "data_hash": "33aad02f87005f14",
  "next_feature_week": 14,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
@@ -26,7 +26,7 @@
    "away_qb_id": "00-0033077",
    "away_qb_name": "Dak Prescott",
    "away_qb_source": "nflverse",
-   "logged": true
+   "logged": false
   },
   {
    "game_id": "2026_14_MIN_NE",
