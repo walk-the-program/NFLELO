@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "season": 2026,
   "week": 13,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.7,
+  "hfa_current": 34.9,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -52,36 +52,36 @@
       "rank_change": 2
     },
     {
+      "franchise": "SEA",
+      "rating": 1621.1,
+      "rank": 5,
+      "last_game_date": "2026-12-07",
+      "rating_change": 15.8,
+      "rank_change": 3
+    },
+    {
       "franchise": "MIN",
       "rating": 1614.2,
-      "rank": 5,
+      "rank": 6,
       "last_game_date": "2026-12-06",
       "rating_change": 15.2,
-      "rank_change": 5
+      "rank_change": 4
     },
     {
       "franchise": "DEN",
       "rating": 1613.9,
-      "rank": 6,
+      "rank": 7,
       "last_game_date": "2026-12-06",
       "rating_change": 8.5,
-      "rank_change": 1
+      "rank_change": 0
     },
     {
       "franchise": "KC",
       "rating": 1609.2,
-      "rank": 7,
+      "rank": 8,
       "last_game_date": "2026-12-03",
       "rating_change": 26.1,
-      "rank_change": 4
-    },
-    {
-      "franchise": "SEA",
-      "rating": 1605.3,
-      "rank": 8,
-      "last_game_date": "2026-11-29",
-      "rating_change": 0.0,
-      "rank_change": 0
+      "rank_change": 3
     },
     {
       "franchise": "JAX",
@@ -160,32 +160,32 @@
       "rating": 1475.3,
       "rank": 18,
       "last_game_date": "2026-12-06",
-      "rating_change": 20.0,
-      "rank_change": 2
+      "rating_change": -15.2,
+      "rank_change": -1
     },
     {
       "franchise": "TB",
       "rating": 1458.0,
       "rank": 19,
       "last_game_date": "2026-12-06",
-      "rating_change": -21.5,
-      "rank_change": -2
-    },
-    {
-      "franchise": "DAL",
-      "rating": 1457.8,
-      "rank": 20,
-      "last_game_date": "2026-11-26",
-      "rating_change": 0.0,
-      "rank_change": -1
+      "rating_change": 13.7,
+      "rank_change": 1
     },
     {
       "franchise": "WAS",
       "rating": 1444.2,
-      "rank": 21,
+      "rank": 20,
       "last_game_date": "2026-12-06",
       "rating_change": -31.6,
-      "rank_change": -3
+      "rank_change": -2
+    },
+    {
+      "franchise": "DAL",
+      "rating": 1442.0,
+      "rank": 21,
+      "last_game_date": "2026-12-07",
+      "rating_change": -15.8,
+      "rank_change": -2
     },
     {
       "franchise": "BAL",
