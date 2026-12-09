@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-12-08T21:08:28Z",
+ "run_at_utc": "2026-12-09T23:50:54Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "a222f2705fe69bfd",
+ "data_hash": "682575e54365550c",
  "next_feature_week": 14,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
@@ -79,18 +79,18 @@
    "kickoff_utc": "2026-12-13T18:00:00Z",
    "home_team": "CLE",
    "away_team": "ATL",
-   "p_home_model": 0.6401,
-   "spread_model": 4.5,
+   "p_home_model": 0.7174,
+   "spread_model": 7.0,
    "elo_logit": 0.71085,
    "adj_epa_margin": 0.02378,
    "qb_delta_home": -0.00782,
-   "qb_delta_away": -0.0005,
-   "qb_delta_diff": -0.00732,
+   "qb_delta_away": -0.09659,
+   "qb_delta_diff": 0.08876,
    "home_qb_id": "00-0040668",
    "home_qb_name": "Shedeur Sanders",
    "home_qb_source": "nflverse",
-   "away_qb_id": "00-0039917",
-   "away_qb_name": "Michael Penix Jr.",
+   "away_qb_id": "00-0027973",
+   "away_qb_name": "Andy Dalton",
    "away_qb_source": "nflverse",
    "logged": true
   },
@@ -352,10 +352,10 @@
    "qb_delta_diff": -0.04514,
    "home_qb_id": "00-0036355",
    "home_qb_name": "Justin Herbert",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0037834",
    "away_qb_name": "Brock Purdy",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -374,10 +374,10 @@
    "qb_delta_diff": -0.02638,
    "home_qb_id": "00-0039398",
    "home_qb_name": "Joe Milton III",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0034869",
    "away_qb_name": "Sam Darnold",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -396,10 +396,10 @@
    "qb_delta_diff": -0.02085,
    "home_qb_id": "00-0034857",
    "home_qb_name": "Josh Allen",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0039918",
    "away_qb_name": "Caleb Williams",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -418,10 +418,10 @@
    "qb_delta_diff": -0.02421,
    "home_qb_id": "00-0039150",
    "home_qb_name": "Bryce Young",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0036442",
    "away_qb_name": "Joe Burrow",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -440,10 +440,10 @@
    "qb_delta_diff": 0.12847,
    "home_qb_id": "00-0036264",
    "home_qb_name": "Jordan Love",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0040014",
    "away_qb_name": "Kyle McCord",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -462,10 +462,10 @@
    "qb_delta_diff": 0.01052,
    "home_qb_id": "00-0039163",
    "home_qb_name": "C.J. Stroud",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0036971",
    "away_qb_name": "Trevor Lawrence",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -484,10 +484,10 @@
    "qb_delta_diff": 0.02693,
    "home_qb_id": "00-0039923",
    "home_qb_name": "J.J. McCarthy",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0040668",
    "away_qb_name": "Shedeur Sanders",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -506,10 +506,10 @@
    "qb_delta_diff": 0.13667,
    "home_qb_id": "00-0034771",
    "home_qb_name": "Mason Rudolph",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0033119",
    "away_qb_name": "Jacoby Brissett",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -528,10 +528,10 @@
    "qb_delta_diff": 0.09645,
    "home_qb_id": "00-0034855",
    "home_qb_name": "Baker Mayfield",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0039376",
    "away_qb_name": "Spencer Rattler",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -550,10 +550,10 @@
    "qb_delta_diff": -0.06287,
    "home_qb_id": "00-0040676",
    "home_qb_name": "Cam Ward",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0039164",
    "away_qb_name": "Anthony Richardson",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -563,19 +563,19 @@
    "kickoff_utc": "2026-12-20T18:00:00Z",
    "home_team": "WAS",
    "away_team": "ATL",
-   "p_home_model": 0.601,
-   "spread_model": 3.2,
+   "p_home_model": 0.6825,
+   "spread_model": 5.7,
    "elo_logit": 0.47177,
    "adj_epa_margin": -0.00741,
    "qb_delta_home": 0.00838,
-   "qb_delta_away": -0.0005,
-   "qb_delta_diff": 0.00888,
+   "qb_delta_away": -0.09659,
+   "qb_delta_diff": 0.10496,
    "home_qb_id": "00-0039910",
    "home_qb_name": "Jayden Daniels",
-   "home_qb_source": "last_starter",
-   "away_qb_id": "00-0039917",
-   "away_qb_name": "Michael Penix Jr.",
-   "away_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
+   "away_qb_id": "00-0027973",
+   "away_qb_name": "Andy Dalton",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -594,10 +594,10 @@
    "qb_delta_diff": -0.02768,
    "home_qb_id": "00-0039577",
    "home_qb_name": "Kedon Slovis",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0030565",
    "away_qb_name": "Geno Smith",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -616,10 +616,10 @@
    "qb_delta_diff": -0.001,
    "home_qb_id": "00-0026498",
    "home_qb_name": "Matthew Stafford",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0033077",
    "away_qb_name": "Dak Prescott",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -638,10 +638,10 @@
    "qb_delta_diff": -0.10851,
    "home_qb_id": "00-0041562",
    "home_qb_name": "Fernando Mendoza",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0039732",
    "away_qb_name": "Bo Nix",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -660,10 +660,10 @@
    "qb_delta_diff": 0.08645,
    "home_qb_id": "00-0029604",
    "home_qb_name": "Kirk Cousins",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0033106",
    "away_qb_name": "Jared Goff",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
@@ -682,10 +682,10 @@
    "qb_delta_diff": 0.15658,
    "home_qb_id": "00-0033873",
    "home_qb_name": "Patrick Mahomes",
-   "home_qb_source": "last_starter",
+   "home_qb_source": "nflverse",
    "away_qb_id": "00-0038476",
    "away_qb_name": "Tommy DeVito",
-   "away_qb_source": "last_starter",
+   "away_qb_source": "nflverse",
    "logged": true
   },
   {
