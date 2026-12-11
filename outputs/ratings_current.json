@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-10",
   "season": 2026,
-  "week": 13,
+  "week": 14,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.9,
+  "hfa_current": 34.6,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -49,7 +49,7 @@
       "rank": 4,
       "last_game_date": "2026-12-06",
       "rating_change": 11.2,
-      "rank_change": 2
+      "rank_change": 1
     },
     {
       "franchise": "SEA",
@@ -61,10 +61,10 @@
     },
     {
       "franchise": "MIN",
-      "rating": 1614.2,
+      "rating": 1620.6,
       "rank": 6,
-      "last_game_date": "2026-12-06",
-      "rating_change": 15.2,
+      "last_game_date": "2026-12-10",
+      "rating_change": 21.6,
       "rank_change": 4
     },
     {
@@ -80,8 +80,8 @@
       "rating": 1609.2,
       "rank": 8,
       "last_game_date": "2026-12-03",
-      "rating_change": 26.1,
-      "rank_change": 3
+      "rating_change": 0.0,
+      "rank_change": -2
     },
     {
       "franchise": "JAX",
@@ -96,8 +96,8 @@
       "rating": 1598.1,
       "rank": 10,
       "last_game_date": "2026-12-03",
-      "rating_change": -26.1,
-      "rank_change": -5
+      "rating_change": 0.0,
+      "rank_change": 1
     },
     {
       "franchise": "PIT",
@@ -117,10 +117,10 @@
     },
     {
       "franchise": "NE",
-      "rating": 1556.2,
+      "rating": 1549.8,
       "rank": 13,
-      "last_game_date": "2026-12-06",
-      "rating_change": 15.7,
+      "last_game_date": "2026-12-10",
+      "rating_change": 9.3,
       "rank_change": 0
     },
     {
