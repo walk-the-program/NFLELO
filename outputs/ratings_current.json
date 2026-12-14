@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 14,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.8,
+  "hfa_current": 34.6,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -29,10 +29,10 @@
     },
     {
       "franchise": "BUF",
-      "rating": 1684.8,
+      "rating": 1694.1,
       "rank": 2,
-      "last_game_date": "2026-12-06",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-13",
+      "rating_change": 9.3,
       "rank_change": 0
     },
     {
@@ -88,7 +88,7 @@
       "rating": 1588.7,
       "rank": 9,
       "last_game_date": "2026-12-13",
-      "rating_change": 24.8,
+      "rating_change": 24.9,
       "rank_change": 3
     },
     {
@@ -101,10 +101,10 @@
     },
     {
       "franchise": "KC",
-      "rating": 1584.4,
+      "rating": 1584.3,
       "rank": 11,
       "last_game_date": "2026-12-13",
-      "rating_change": -24.8,
+      "rating_change": -24.9,
       "rank_change": -4
     },
     {
@@ -125,10 +125,10 @@
     },
     {
       "franchise": "GB",
-      "rating": 1544.5,
+      "rating": 1535.2,
       "rank": 14,
-      "last_game_date": "2026-12-06",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-13",
+      "rating_change": -9.3,
       "rank_change": 0
     },
     {
@@ -200,7 +200,7 @@
       "rating": 1409.5,
       "rank": 23,
       "last_game_date": "2026-12-13",
-      "rating_change": 42.4,
+      "rating_change": 42.3,
       "rank_change": 5
     },
     {
@@ -232,7 +232,7 @@
       "rating": 1369.5,
       "rank": 27,
       "last_game_date": "2026-12-13",
-      "rating_change": -42.4,
+      "rating_change": -42.3,
       "rank_change": -4
     },
     {
