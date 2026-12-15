@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-12-14T22:09:08Z",
+ "run_at_utc": "2026-12-15T03:01:15Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "1ac811e3b3659247",
+ "data_hash": "329332ea763bda5c",
  "next_feature_week": 15,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
@@ -26,7 +26,7 @@
    "away_qb_id": "00-0034771",
    "away_qb_name": "Mason Rudolph",
    "away_qb_source": "nflverse",
-   "logged": true
+   "logged": false
   },
   {
    "game_id": "2026_15_SF_LAC",
