@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-17",
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
   "hfa_current": 34.8,
   "config": {
@@ -21,10 +21,10 @@
   "teams": [
     {
       "franchise": "SF",
-      "rating": 1708.9,
+      "rating": 1715.7,
       "rank": 1,
-      "last_game_date": "2026-12-13",
-      "rating_change": 16.9,
+      "last_game_date": "2026-12-17",
+      "rating_change": 23.7,
       "rank_change": 0
     },
     {
@@ -72,7 +72,7 @@
       "rating": 1620.6,
       "rank": 7,
       "last_game_date": "2026-12-10",
-      "rating_change": 6.4,
+      "rating_change": 0.0,
       "rank_change": -1
     },
     {
@@ -120,7 +120,7 @@
       "rating": 1549.8,
       "rank": 13,
       "last_game_date": "2026-12-10",
-      "rating_change": -6.4,
+      "rating_change": 0.0,
       "rank_change": 0
     },
     {
@@ -204,20 +204,20 @@
       "rank_change": 5
     },
     {
-      "franchise": "LAC",
-      "rating": 1384.1,
-      "rank": 24,
-      "last_game_date": "2026-12-13",
-      "rating_change": 43.1,
-      "rank_change": 6
-    },
-    {
       "franchise": "ATL",
       "rating": 1380.2,
-      "rank": 25,
+      "rank": 24,
       "last_game_date": "2026-12-13",
       "rating_change": -16.9,
-      "rank_change": 0
+      "rank_change": 1
+    },
+    {
+      "franchise": "LAC",
+      "rating": 1377.4,
+      "rank": 25,
+      "last_game_date": "2026-12-17",
+      "rating_change": 36.4,
+      "rank_change": 5
     },
     {
       "franchise": "NYJ",
