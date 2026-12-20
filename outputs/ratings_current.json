@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-19",
   "season": 2026,
   "week": 15,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.8,
+  "hfa_current": 34.9,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -29,26 +29,26 @@
     },
     {
       "franchise": "BUF",
-      "rating": 1694.1,
+      "rating": 1710.2,
       "rank": 2,
-      "last_game_date": "2026-12-13",
-      "rating_change": 9.3,
+      "last_game_date": "2026-12-19",
+      "rating_change": 25.4,
       "rank_change": 0
     },
     {
       "franchise": "CHI",
-      "rating": 1674.7,
+      "rating": 1658.6,
       "rank": 3,
-      "last_game_date": "2026-12-13",
-      "rating_change": 4.6,
+      "last_game_date": "2026-12-19",
+      "rating_change": -11.4,
       "rank_change": 0
     },
     {
       "franchise": "SEA",
-      "rating": 1638.7,
+      "rating": 1646.9,
       "rank": 4,
-      "last_game_date": "2026-12-13",
-      "rating_change": 17.6,
+      "last_game_date": "2026-12-19",
+      "rating_change": 25.8,
       "rank_change": 1
     },
     {
@@ -228,20 +228,20 @@
       "rank_change": 0
     },
     {
-      "franchise": "PHI",
-      "rating": 1369.5,
-      "rank": 27,
-      "last_game_date": "2026-12-13",
-      "rating_change": -42.3,
-      "rank_change": -4
-    },
-    {
       "franchise": "LV",
       "rating": 1367.6,
-      "rank": 28,
+      "rank": 27,
       "last_game_date": "2026-12-13",
       "rating_change": -43.1,
-      "rank_change": -4
+      "rank_change": -3
+    },
+    {
+      "franchise": "PHI",
+      "rating": 1361.3,
+      "rank": 28,
+      "last_game_date": "2026-12-19",
+      "rating_change": -50.5,
+      "rank_change": -5
     },
     {
       "franchise": "NO",
