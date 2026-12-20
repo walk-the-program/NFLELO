@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "season": 2026,
   "week": 15,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.9,
+  "hfa_current": 34.8,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -24,7 +24,7 @@
       "rating": 1715.7,
       "rank": 1,
       "last_game_date": "2026-12-17",
-      "rating_change": 23.7,
+      "rating_change": 6.7,
       "rank_change": 0
     },
     {
@@ -32,7 +32,7 @@
       "rating": 1710.2,
       "rank": 2,
       "last_game_date": "2026-12-19",
-      "rating_change": 25.4,
+      "rating_change": 16.1,
       "rank_change": 0
     },
     {
@@ -40,7 +40,7 @@
       "rating": 1658.6,
       "rank": 3,
       "last_game_date": "2026-12-19",
-      "rating_change": -11.4,
+      "rating_change": -16.1,
       "rank_change": 0
     },
     {
@@ -48,24 +48,24 @@
       "rating": 1646.9,
       "rank": 4,
       "last_game_date": "2026-12-19",
-      "rating_change": 25.8,
-      "rank_change": 1
+      "rating_change": 8.2,
+      "rank_change": 0
     },
     {
       "franchise": "JAX",
-      "rating": 1627.2,
+      "rating": 1641.8,
       "rank": 5,
-      "last_game_date": "2026-12-14",
-      "rating_change": 24.4,
-      "rank_change": 4
+      "last_game_date": "2026-12-20",
+      "rating_change": 39.0,
+      "rank_change": 3
     },
     {
       "franchise": "DET",
       "rating": 1626.1,
       "rank": 6,
       "last_game_date": "2026-12-13",
-      "rating_change": 4.6,
-      "rank_change": -2
+      "rating_change": 0.0,
+      "rank_change": -1
     },
     {
       "franchise": "MIN",
@@ -80,175 +80,175 @@
       "rating": 1618.8,
       "rank": 8,
       "last_game_date": "2026-12-13",
-      "rating_change": 4.8,
+      "rating_change": 0.0,
       "rank_change": -1
-    },
-    {
-      "franchise": "CIN",
-      "rating": 1588.7,
-      "rank": 9,
-      "last_game_date": "2026-12-13",
-      "rating_change": 24.9,
-      "rank_change": 3
     },
     {
       "franchise": "KC",
       "rating": 1584.3,
-      "rank": 10,
+      "rank": 9,
       "last_game_date": "2026-12-13",
-      "rating_change": -24.9,
-      "rank_change": -2
+      "rating_change": 0.0,
+      "rank_change": 2
     },
     {
       "franchise": "LA",
       "rating": 1581.2,
-      "rank": 11,
+      "rank": 10,
       "last_game_date": "2026-12-13",
-      "rating_change": -16.9,
-      "rank_change": -1
+      "rating_change": 0.0,
+      "rank_change": 2
     },
     {
       "franchise": "PIT",
-      "rating": 1560.4,
-      "rank": 12,
-      "last_game_date": "2026-12-14",
-      "rating_change": -24.4,
+      "rating": 1555.8,
+      "rank": 11,
+      "last_game_date": "2026-12-20",
+      "rating_change": -29.0,
       "rank_change": -1
     },
     {
       "franchise": "NE",
       "rating": 1549.8,
-      "rank": 13,
+      "rank": 12,
       "last_game_date": "2026-12-10",
       "rating_change": 0.0,
-      "rank_change": 0
+      "rank_change": 1
+    },
+    {
+      "franchise": "CIN",
+      "rating": 1549.2,
+      "rank": 13,
+      "last_game_date": "2026-12-20",
+      "rating_change": -39.4,
+      "rank_change": -4
     },
     {
       "franchise": "GB",
-      "rating": 1535.2,
+      "rating": 1545.3,
       "rank": 14,
-      "last_game_date": "2026-12-13",
-      "rating_change": -9.3,
+      "last_game_date": "2026-12-20",
+      "rating_change": 10.1,
       "rank_change": 0
-    },
-    {
-      "franchise": "HOU",
-      "rating": 1513.0,
-      "rank": 15,
-      "last_game_date": "2026-12-13",
-      "rating_change": -16.2,
-      "rank_change": 0
-    },
-    {
-      "franchise": "CLE",
-      "rating": 1502.6,
-      "rank": 16,
-      "last_game_date": "2026-12-13",
-      "rating_change": 16.9,
-      "rank_change": 1
     },
     {
       "franchise": "CAR",
-      "rating": 1492.4,
-      "rank": 17,
-      "last_game_date": "2026-12-13",
-      "rating_change": 17.0,
-      "rank_change": 1
+      "rating": 1531.8,
+      "rank": 15,
+      "last_game_date": "2026-12-20",
+      "rating_change": 39.4,
+      "rank_change": 2
+    },
+    {
+      "franchise": "HOU",
+      "rating": 1498.4,
+      "rank": 16,
+      "last_game_date": "2026-12-20",
+      "rating_change": -14.6,
+      "rank_change": -1
     },
     {
       "franchise": "NYG",
-      "rating": 1474.9,
+      "rating": 1496.3,
+      "rank": 17,
+      "last_game_date": "2026-12-20",
+      "rating_change": 21.5,
+      "rank_change": 1
+    },
+    {
+      "franchise": "CLE",
+      "rating": 1481.1,
       "rank": 18,
-      "last_game_date": "2026-12-13",
-      "rating_change": -17.6,
+      "last_game_date": "2026-12-20",
+      "rating_change": -21.5,
       "rank_change": -2
     },
     {
-      "franchise": "TB",
-      "rating": 1465.1,
-      "rank": 19,
-      "last_game_date": "2026-12-13",
-      "rating_change": 7.1,
-      "rank_change": 0
-    },
-    {
       "franchise": "WAS",
-      "rating": 1460.4,
-      "rank": 20,
-      "last_game_date": "2026-12-13",
-      "rating_change": 16.2,
-      "rank_change": 0
+      "rating": 1450.8,
+      "rank": 19,
+      "last_game_date": "2026-12-20",
+      "rating_change": -9.7,
+      "rank_change": 1
     },
     {
       "franchise": "DAL",
       "rating": 1442.0,
-      "rank": 21,
+      "rank": 20,
       "last_game_date": "2026-12-07",
       "rating_change": 0.0,
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "franchise": "BAL",
-      "rating": 1424.4,
-      "rank": 22,
-      "last_game_date": "2026-12-13",
-      "rating_change": -7.1,
-      "rank_change": 0
+      "rating": 1428.9,
+      "rank": 21,
+      "last_game_date": "2026-12-20",
+      "rating_change": 4.5,
+      "rank_change": 1
     },
     {
-      "franchise": "IND",
-      "rating": 1409.5,
+      "franchise": "TB",
+      "rating": 1426.9,
+      "rank": 22,
+      "last_game_date": "2026-12-20",
+      "rating_change": -38.2,
+      "rank_change": -3
+    },
+    {
+      "franchise": "NO",
+      "rating": 1394.5,
       "rank": 23,
-      "last_game_date": "2026-12-13",
-      "rating_change": 42.3,
-      "rank_change": 5
+      "last_game_date": "2026-12-20",
+      "rating_change": 38.2,
+      "rank_change": 6
     },
     {
       "franchise": "ATL",
-      "rating": 1380.2,
+      "rating": 1389.8,
       "rank": 24,
-      "last_game_date": "2026-12-13",
-      "rating_change": -16.9,
+      "last_game_date": "2026-12-20",
+      "rating_change": 9.7,
       "rank_change": 1
+    },
+    {
+      "franchise": "IND",
+      "rating": 1386.2,
+      "rank": 25,
+      "last_game_date": "2026-12-20",
+      "rating_change": -23.3,
+      "rank_change": -2
     },
     {
       "franchise": "LAC",
       "rating": 1377.4,
-      "rank": 25,
+      "rank": 26,
       "last_game_date": "2026-12-17",
-      "rating_change": 36.4,
-      "rank_change": 5
+      "rating_change": -6.7,
+      "rank_change": -2
     },
     {
       "franchise": "NYJ",
       "rating": 1374.8,
-      "rank": 26,
+      "rank": 27,
       "last_game_date": "2026-12-13",
-      "rating_change": -4.8,
-      "rank_change": 0
+      "rating_change": 0.0,
+      "rank_change": -1
     },
     {
       "franchise": "LV",
       "rating": 1367.6,
-      "rank": 27,
+      "rank": 28,
       "last_game_date": "2026-12-13",
-      "rating_change": -43.1,
-      "rank_change": -3
+      "rating_change": 0.0,
+      "rank_change": 0
     },
     {
       "franchise": "PHI",
       "rating": 1361.3,
-      "rank": 28,
-      "last_game_date": "2026-12-19",
-      "rating_change": -50.5,
-      "rank_change": -5
-    },
-    {
-      "franchise": "NO",
-      "rating": 1356.3,
       "rank": 29,
-      "last_game_date": "2026-12-13",
-      "rating_change": -17.0,
+      "last_game_date": "2026-12-19",
+      "rating_change": -8.2,
       "rank_change": -2
     },
     {
@@ -257,22 +257,22 @@
       "rank": 30,
       "last_game_date": "2026-12-06",
       "rating_change": 0.0,
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "franchise": "TEN",
-      "rating": 1316.0,
+      "rating": 1339.3,
       "rank": 31,
-      "last_game_date": "2026-12-13",
-      "rating_change": -4.6,
+      "last_game_date": "2026-12-20",
+      "rating_change": 23.3,
       "rank_change": 0
     },
     {
       "franchise": "MIA",
-      "rating": 1310.7,
+      "rating": 1300.5,
       "rank": 32,
-      "last_game_date": "2026-12-13",
-      "rating_change": -4.6,
+      "last_game_date": "2026-12-20",
+      "rating_change": -10.1,
       "rank_change": 0
     }
   ]
