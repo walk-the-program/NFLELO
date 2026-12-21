@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 15,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.6,
+  "hfa_current": 34.3,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -61,10 +61,10 @@
     },
     {
       "franchise": "DET",
-      "rating": 1626.1,
+      "rating": 1641.4,
       "rank": 6,
-      "last_game_date": "2026-12-13",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-20",
+      "rating_change": 15.2,
       "rank_change": -1
     },
     {
@@ -77,10 +77,10 @@
     },
     {
       "franchise": "MIN",
-      "rating": 1620.6,
+      "rating": 1605.4,
       "rank": 8,
-      "last_game_date": "2026-12-10",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-20",
+      "rating_change": -15.2,
       "rank_change": -2
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "franchise": "GB",
-      "rating": 1545.3,
+      "rating": 1545.4,
       "rank": 14,
       "last_game_date": "2026-12-20",
       "rating_change": 10.1,
@@ -261,7 +261,7 @@
     },
     {
       "franchise": "ARI",
-      "rating": 1316.1,
+      "rating": 1316.2,
       "rank": 31,
       "last_game_date": "2026-12-20",
       "rating_change": -31.7,
