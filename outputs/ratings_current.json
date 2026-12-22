@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "season": 2026,
   "week": 15,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.3,
+  "hfa_current": 34.0,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -56,8 +56,8 @@
       "rating": 1641.8,
       "rank": 5,
       "last_game_date": "2026-12-20",
-      "rating_change": 39.0,
-      "rank_change": 3
+      "rating_change": 14.6,
+      "rank_change": 0
     },
     {
       "franchise": "DET",
@@ -65,7 +65,7 @@
       "rank": 6,
       "last_game_date": "2026-12-20",
       "rating_change": 15.2,
-      "rank_change": -1
+      "rank_change": 0
     },
     {
       "franchise": "DEN",
@@ -73,7 +73,7 @@
       "rank": 7,
       "last_game_date": "2026-12-20",
       "rating_change": 2.8,
-      "rank_change": 0
+      "rank_change": 1
     },
     {
       "franchise": "MIN",
@@ -81,7 +81,7 @@
       "rank": 8,
       "last_game_date": "2026-12-20",
       "rating_change": -15.2,
-      "rank_change": -2
+      "rank_change": -1
     },
     {
       "franchise": "LA",
@@ -89,31 +89,31 @@
       "rank": 9,
       "last_game_date": "2026-12-20",
       "rating_change": 10.3,
-      "rank_change": 3
+      "rank_change": 2
     },
     {
       "franchise": "KC",
-      "rating": 1584.3,
+      "rating": 1567.2,
       "rank": 10,
-      "last_game_date": "2026-12-13",
-      "rating_change": 0.0,
-      "rank_change": 1
+      "last_game_date": "2026-12-21",
+      "rating_change": -17.1,
+      "rank_change": 0
+    },
+    {
+      "franchise": "NE",
+      "rating": 1566.9,
+      "rank": 11,
+      "last_game_date": "2026-12-21",
+      "rating_change": 17.1,
+      "rank_change": 2
     },
     {
       "franchise": "PIT",
       "rating": 1555.8,
-      "rank": 11,
-      "last_game_date": "2026-12-20",
-      "rating_change": -29.0,
-      "rank_change": -1
-    },
-    {
-      "franchise": "NE",
-      "rating": 1549.8,
       "rank": 12,
-      "last_game_date": "2026-12-10",
-      "rating_change": 0.0,
-      "rank_change": 1
+      "last_game_date": "2026-12-20",
+      "rating_change": -4.5,
+      "rank_change": 0
     },
     {
       "franchise": "CIN",
