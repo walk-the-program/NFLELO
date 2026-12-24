@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-12-23T16:14:03Z",
+ "run_at_utc": "2026-12-24T12:55:13Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "440c953a8ef23272",
+ "data_hash": "d34b61e262e1c2a2",
  "next_feature_week": 16,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
