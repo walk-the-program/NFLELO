@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "season": 2026,
   "week": 16,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 33.8,
+  "hfa_current": 34.0,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -20,35 +20,35 @@
   },
   "teams": [
     {
-      "franchise": "SF",
-      "rating": 1715.7,
+      "franchise": "BUF",
+      "rating": 1723.4,
       "rank": 1,
-      "last_game_date": "2026-12-17",
-      "rating_change": 0.0,
-      "rank_change": 0
+      "last_game_date": "2026-12-25",
+      "rating_change": 29.3,
+      "rank_change": 1
     },
     {
-      "franchise": "BUF",
-      "rating": 1710.2,
+      "franchise": "SF",
+      "rating": 1715.7,
       "rank": 2,
-      "last_game_date": "2026-12-19",
-      "rating_change": 16.1,
-      "rank_change": 0
+      "last_game_date": "2026-12-17",
+      "rating_change": 0.0,
+      "rank_change": -1
     },
     {
       "franchise": "CHI",
-      "rating": 1658.6,
+      "rating": 1664.8,
       "rank": 3,
-      "last_game_date": "2026-12-19",
-      "rating_change": -16.1,
+      "last_game_date": "2026-12-25",
+      "rating_change": -9.9,
       "rank_change": 0
     },
     {
       "franchise": "SEA",
-      "rating": 1646.9,
+      "rating": 1661.9,
       "rank": 4,
-      "last_game_date": "2026-12-19",
-      "rating_change": 8.2,
+      "last_game_date": "2026-12-25",
+      "rating_change": 23.2,
       "rank_change": 0
     },
     {
@@ -69,10 +69,10 @@
     },
     {
       "franchise": "DEN",
-      "rating": 1621.6,
+      "rating": 1608.3,
       "rank": 7,
-      "last_game_date": "2026-12-20",
-      "rating_change": 2.8,
+      "last_game_date": "2026-12-25",
+      "rating_change": -10.4,
       "rank_change": 1
     },
     {
@@ -85,10 +85,10 @@
     },
     {
       "franchise": "LA",
-      "rating": 1591.5,
+      "rating": 1576.6,
       "rank": 9,
-      "last_game_date": "2026-12-20",
-      "rating_change": 10.3,
+      "last_game_date": "2026-12-25",
+      "rating_change": -4.6,
       "rank_change": 2
     },
     {
@@ -125,10 +125,10 @@
     },
     {
       "franchise": "GB",
-      "rating": 1545.4,
+      "rating": 1539.2,
       "rank": 14,
-      "last_game_date": "2026-12-20",
-      "rating_change": 10.1,
+      "last_game_date": "2026-12-25",
+      "rating_change": 4.0,
       "rank_change": 0
     },
     {
