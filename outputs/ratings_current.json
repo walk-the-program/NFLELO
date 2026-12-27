@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 16,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 33.2,
+  "hfa_current": 33.4,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -136,7 +136,7 @@
       "rating": 1515.9,
       "rank": 15,
       "last_game_date": "2026-12-27",
-      "rating_change": -33.9,
+      "rating_change": -33.8,
       "rank_change": -3
     },
     {
@@ -165,10 +165,10 @@
     },
     {
       "franchise": "CLE",
-      "rating": 1481.1,
+      "rating": 1466.4,
       "rank": 19,
-      "last_game_date": "2026-12-20",
-      "rating_change": 0.0,
+      "last_game_date": "2026-12-27",
+      "rating_change": -14.7,
       "rank_change": -1
     },
     {
@@ -176,7 +176,7 @@
       "rating": 1457.4,
       "rank": 20,
       "last_game_date": "2026-12-27",
-      "rating_change": 51.0,
+      "rating_change": 50.9,
       "rank_change": 3
     },
     {
@@ -184,24 +184,24 @@
       "rating": 1455.5,
       "rank": 21,
       "last_game_date": "2026-12-27",
-      "rating_change": 28.5,
+      "rating_change": 28.6,
       "rank_change": 1
+    },
+    {
+      "franchise": "BAL",
+      "rating": 1443.7,
+      "rank": 22,
+      "last_game_date": "2026-12-27",
+      "rating_change": 14.7,
+      "rank_change": -1
     },
     {
       "franchise": "DAL",
       "rating": 1431.7,
-      "rank": 22,
-      "last_game_date": "2026-12-20",
-      "rating_change": 0.0,
-      "rank_change": -2
-    },
-    {
-      "franchise": "BAL",
-      "rating": 1428.9,
       "rank": 23,
       "last_game_date": "2026-12-20",
       "rating_change": 0.0,
-      "rank_change": -2
+      "rank_change": -3
     },
     {
       "franchise": "NO",
@@ -240,7 +240,7 @@
       "rating": 1361.3,
       "rank": 28,
       "last_game_date": "2026-12-27",
-      "rating_change": -28.5,
+      "rating_change": -28.6,
       "rank_change": -3
     },
     {
