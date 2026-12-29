@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "run_at_utc": "2026-12-28T13:59:36Z",
+ "run_at_utc": "2026-12-29T03:01:35Z",
  "model_version": "A4s-2026-c6b394e8+M-2026-4aab0795",
- "data_hash": "888da501f5528ab2",
+ "data_hash": "e9955b5c5ab7e51e",
  "next_feature_week": 17,
  "note": "Every unplayed game at run time. Only games with logged = true were before kickoff and went into the ledger; the others had already kicked off. No market data here.",
  "games": [
@@ -26,7 +26,7 @@
    "away_qb_id": "00-0039923",
    "away_qb_name": "J.J. McCarthy",
    "away_qb_source": "nflverse",
-   "logged": true
+   "logged": false
   },
   {
    "game_id": "2026_17_BAL_CIN",
