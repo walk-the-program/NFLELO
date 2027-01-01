@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-31",
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "change_is_since": "ratings 7 days before as_of (teams with no earlier game show 0)",
-  "hfa_current": 34.0,
+  "hfa_current": 34.1,
   "config": {
     "start": 1500.0,
     "k": 20.0,
@@ -84,28 +84,28 @@
       "rank_change": 2
     },
     {
+      "franchise": "CIN",
+      "rating": 1578.3,
+      "rank": 9,
+      "last_game_date": "2026-12-31",
+      "rating_change": 29.1,
+      "rank_change": 4
+    },
+    {
       "franchise": "LA",
       "rating": 1576.6,
-      "rank": 9,
+      "rank": 10,
       "last_game_date": "2026-12-25",
       "rating_change": -15.0,
-      "rank_change": 0
+      "rank_change": -1
     },
     {
       "franchise": "MIN",
       "rating": 1571.4,
-      "rank": 10,
-      "last_game_date": "2026-12-26",
-      "rating_change": -34.0,
-      "rank_change": -2
-    },
-    {
-      "franchise": "CIN",
-      "rating": 1567.2,
       "rank": 11,
       "last_game_date": "2026-12-26",
-      "rating_change": 17.9,
-      "rank_change": 2
+      "rating_change": -34.0,
+      "rank_change": -3
     },
     {
       "franchise": "CAR",
@@ -144,7 +144,7 @@
       "rating": 1509.3,
       "rank": 16,
       "last_game_date": "2026-12-24",
-      "rating_change": 10.9,
+      "rating_change": 0.0,
       "rank_change": 0
     },
     {
@@ -189,10 +189,10 @@
     },
     {
       "franchise": "BAL",
-      "rating": 1443.7,
+      "rating": 1432.5,
       "rank": 22,
-      "last_game_date": "2026-12-27",
-      "rating_change": 14.7,
+      "last_game_date": "2026-12-31",
+      "rating_change": 3.6,
       "rank_change": -1
     },
     {
@@ -248,7 +248,7 @@
       "rating": 1350.4,
       "rank": 29,
       "last_game_date": "2026-12-24",
-      "rating_change": -10.9,
+      "rating_change": 0.0,
       "rank_change": 0
     },
     {
